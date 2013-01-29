@@ -7,3 +7,5 @@ dist
 *.egg
 *.egg-info
 _build
+config.bat
+node_modules
